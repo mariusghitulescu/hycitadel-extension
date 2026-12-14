@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>HyCitadel search</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <form id="form" role="search">
+    <input id="q" type="search" placeholder="Item, block, mob or game ID" autocomplete="off" spellcheck="false" autofocus aria-label="Search HyCitadel">
+  </form>
+  <ol id="hits"></ol>
+  <p id="status">Type a name or an ID.</p>
+  <footer>
+    <a id="all" href="https://hycitadel.com/search/">Search on HyCitadel</a>
+    <span>Tip: type <kbd>hy</kbd> and a space in the address bar.</span>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

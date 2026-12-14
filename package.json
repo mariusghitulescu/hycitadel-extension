@@ -1,0 +1,9 @@
+{
+  "name": "hycitadel-extension",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/",
+    "build": "npm test && node build.mjs"
+  }
+}
