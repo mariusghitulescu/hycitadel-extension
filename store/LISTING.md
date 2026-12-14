@@ -34,7 +34,8 @@ HyCitadel is a fan site, not affiliated with or endorsed by Hypixel Studios. Hyt
 ```
 
 **Category:** Lifestyle > Games. **Language:** English.
-**Homepage URL:** https://hycitadel.com/ **Support URL:** https://hycitadel.com/ (the site's contact address).
+**Official URL:** hycitadel.com (verified in Search Console). **Homepage URL:** https://hycitadel.com/extension/ **Support URL:** https://hycitadel.com/extension/#support
+**Privacy policy URL** (Privacy tab, not Store listing): https://hycitadel.com/privacy/
 
 ## Privacy tab
 
