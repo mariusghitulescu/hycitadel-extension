@@ -4,7 +4,7 @@ Paste-ready text for the Chrome Web Store (and later Edge and Firefox). Images i
 `shot-1.png` and `shot-2.png` (1280x800 screenshots), `promo-440x280.png` (small promo tile). The upload
 is `build/hycitadel-chrome-<version>.zip` (`npm run build`).
 
-IP rule (hermes `projects/hytale/data-source-and-ip.md`): "Hytale" only descriptively, no game art, nothing
+IP rule: "Hytale" only descriptively, no game art, nothing
 that suggests endorsement. Keep the not-affiliated line.
 
 ## Store listing tab

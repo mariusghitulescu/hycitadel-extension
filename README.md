@@ -26,4 +26,8 @@ Try it unpacked: in Chrome, open `chrome://extensions`, turn on Developer mode, 
 `build/chrome`. In Firefox, open `about:debugging`, then This Firefox, then "Load Temporary Add-on", and pick
 `build/firefox/manifest.json`.
 
-Plan and store listings: hermes `wayfinder/tickets/hytale/30-browser-extension.md`.
+Store listing copy and images: `store/`.
+
+## Licence
+
+MIT, see `LICENSE`. The HyCitadel name and icon are not covered by the licence.
