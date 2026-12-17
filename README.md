@@ -2,6 +2,9 @@
 
 A browser extension that looks up Hytale items, blocks, mobs and commands on [hycitadel.com](https://hycitadel.com/).
 
+**Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/hycitadel-search-for-hyta/ejbchhgnndnmgaijliogblcnlfgogbjb)
+(also works in Edge). Firefox Add-ons: in review.
+
 - **Address bar:** type `hy`, a space, then a name or a game ID (`hy iron sword`, `hy Ore_Iron`). Pick a suggestion to
   open its page, or press Enter to open the exact match or the search results.
 - **Toolbar button:** the same search in a popup. Arrow keys move, Enter opens.
